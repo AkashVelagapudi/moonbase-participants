@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Join · Moonbase Coding Judge</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/contest.js" defer></script>
+  <script src="/join.js" defer></script>
+</head>
+<body class="portal">
+  <header class="masthead">
+    <a class="wordmark" href="/"><span class="moon-mark" aria-hidden="true"></span>Moonbase Coding Judge</a>
+  </header>
+  <main class="portal-main">
+    <section class="portal-card panel" aria-label="Join contest">
+      <button class="primary" id="start-event" type="button">Join</button>
+      <form id="join-form" hidden>
+        <label for="team">Team name</label>
+        <input id="team" name="team" maxlength="72" required>
+        <div id="event-code-field" hidden>
+          <label for="event-code">Event code</label>
+          <input id="event-code" name="code" autocomplete="off" maxlength="128">
+        </div>
+        <button class="primary" type="submit">Join</button>
+      </form>
+      <a id="resume-event" class="portal-link" href="/play" hidden>Resume coding</a>
+      <p id="join-status" class="field-note" role="status"></p>
+    </section>
+  </main>
+  <div class="moonbase" aria-hidden="true"></div>
+</body>
+</html>

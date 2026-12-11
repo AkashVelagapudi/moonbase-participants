@@ -1,0 +1,9 @@
+judge.example.edu {
+	@moonbase path /config /judge
+	handle @moonbase {
+		reverse_proxy 127.0.0.1:8770
+	}
+	handle {
+		respond "Not Found" 404
+	}
+}

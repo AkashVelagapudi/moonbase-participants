@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090e18">
+  <title>Moonbase Coding Judge · Contest</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/contest.js" defer></script>
+  <script src="/session.js" defer></script>
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="wordmark"><span class="moon-mark" aria-hidden="true"></span> Moonbase Coding Judge</div>
+    <div class="contest-meta">
+      <span id="participant-identity"></span>
+      <div class="timer"><span>Time remaining</span> <time id="countdown">02:00:00</time></div>
+    </div>
+  </header>
+  <p id="time-up" class="time-up" role="status" hidden>Time is up. The editor is read-only and submissions are closed.</p>
+  <section id="fullscreen-gate" class="fullscreen-gate" aria-labelledby="fullscreen-title">
+    <h1 id="fullscreen-title">Enter fullscreen to continue</h1>
+    <p>The contest timer keeps running while coding is paused.</p>
+    <button id="enter-fullscreen" class="primary" type="button">Enter fullscreen</button>
+    <p id="fullscreen-error" class="bad" role="status" hidden></p>
+  </section>
+  <main id="contest-workspace" class="layout" inert>
+    <section class="inputs" aria-label="Problem inputs and test results">
+      <header class="pane-head">
+        <h1 id="problem-title">Prime Range</h1>
+        <nav aria-label="Problems" id="problems"></nav>
+      </header>
+      <section class="panel sample" aria-labelledby="sample-title">
+        <header class="section-head">
+          <h2 id="sample-title">Sample</h2>
+        </header>
+        <div class="sample-grid">
+          <div class="field">
+            <span class="field-label">Input</span>
+            <pre id="sample-input" class="readout"></pre>
+          </div>
+          <div class="field">
+            <span class="field-label">Output</span>
+            <pre id="sample-expected" class="readout expected"></pre>
+          </div>
+        </div>
+      </section>
+      <section class="panel" aria-labelledby="cases-title">
+        <header class="section-head">
+          <h2 id="cases-title">Custom cases</h2>
+          <div class="buttons">
+            <button id="run" type="button" disabled>Run all references</button>
+            <button id="add" type="button" disabled>+ Add case</button>
+          </div>
+        </header>
+        <p id="input-help" class="input-help"></p>
+        <p id="reference-status" class="input-help" role="status"></p>
+        <div id="cases"></div>
+        <details id="hint"><summary>Hint</summary><p id="hint-text"></p></details>
+      </section>
+    </section>
+    <section class="panel workspace" aria-labelledby="editor-title">
+      <header class="pane-head">
+        <h2 id="editor-title"><label for="code" data-pixel>Code editor</label></h2>
+        <div class="buttons">
+          <select id="language" aria-label="Programming language"></select>
+        </div>
+      </header>
+      <div class="editor">
+        <pre id="lines" aria-hidden="true">1</pre>
+        <textarea id="code" spellcheck="false" autocapitalize="off" autocomplete="off" wrap="off" maxlength="60000" placeholder="Write or paste your solution here."></textarea>
+      </div>
+      <footer class="actions">
+        <span id="status" role="status" aria-live="polite">Loading…</span>
+        <div class="buttons">
+          <button id="run-code" type="button" disabled>Run code</button>
+          <button id="submit" class="primary" type="button" disabled>Submit</button>
+        </div>
+      </footer>
+      <div class="editor-results">
+        <pre id="diagnostic" class="readout diagnostic" hidden></pre>
+        <ol id="code-results" hidden aria-label="Test case results"></ol>
+      </div>
+    </section>
+  </main>
+  <div class="moonbase" aria-hidden="true"></div>
+</body>
+</html>
